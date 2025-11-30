@@ -1,0 +1,160 @@
+/* =======================================================
+   RESET BÁSICO E CONFIGURAÇÕES GERAIS
+   ======================================================= */
+
+/* Remove margens e paddings padrões e melhora a consistência */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif; /* Fonte limpa e minimalista */
+}
+
+/* Configurações gerais do corpo da página */
+body {
+    background-color: #f7f7f7; /* fundo com a cor Cinza bem claro */
+    color: #333; /* Texto cinza escuro */
+    padding-top: 70px; /* Espaço para o menu fixo não cobrir o conteúdo */
+    line-height: 1.6; /* Melhora a leitura do texto deixei  em  1.6*/
+}
+
+/* CABEÇALHO E MENU FIXO */
+
+/* Header cabecalho fixo no topo */
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #ffffff; /* fundo deixei a cor Branco  */
+    border-bottom: 1px solid #ddd; /* coloquei uma Linha  separando do conteúdo */
+    height: 70px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000; /* utilizei essa funçao pra garantir que fique acima de tudo */
+}
+
+/* Título do portfólio */
+header h1 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #222; 
+}
+
+/* Lista de navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-left: auto; /* deixe os links para o lado direito */
+}
+
+/* Links do menu */
+nav a {
+    text-decoration: none;
+    color: #555; 
+    font-size: 0.95rem;
+}
+
+/* Efeito ao passar o mouse deixei uma cor azul  */
+nav a:hover {
+    color: #0078d4; 
+}
+
+/* CONTEÚDO */
+
+/* Container principal */
+main {
+    max-width: 900px; /* Largura confortável para leitura */
+    margin: auto;
+    padding: 20px;
+}
+
+/* Estilo padrão das seções */
+.secao {
+    padding: 50px 0;
+    border-bottom: 1px solid #e5e5e5; /* Linha suave entre seções */
+}
+
+
+/* Títulos das seções */
+.secao h2 {
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+    color: #0078d4; /* Azul minimalista */
+}
+
+/* 
+   PORTFÓLIO
+    */
+
+.projeto {
+    margin-bottom: 35px;
+}
+
+.projeto h3 {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.projeto p {
+    margin-bottom: 5px;
+    color: #444;
+}
+
+/* Links dos projetos */
+.projeto a {
+    color: #0078d4;
+    text-decoration: none;
+}
+
+.projeto a:hover {
+    text-decoration: underline;
+}
+
+/* Formulario de contato  quis deixar de uma forma mais simples */
+
+form {
+    max-width: 400px;
+}
+
+/* Labels do formulário */
+form label {
+    margin-top: 12px;
+    display: block;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Campos de texto e textarea */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc; /* Borda clara */
+    border-radius: 5px; /* Cantos arredondados deixem com 5px */
+    margin-top: 5px;
+    background-color: #fff;
+}
+
+
+/* Botão enviar */
+form button {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    background-color: #0078d4;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Hover no botão ao passar o mouse ele fica na cor mais escura  */
+form button:hover {
+    background-color: #005fa3;
+}
+

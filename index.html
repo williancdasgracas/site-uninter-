@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Willian C. Graças | Portfólio</title>
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+
+    <!-- nessa primeira parte eu utilizei o header Cabeçalho principal com menu de navegação que fica na pagina, na parte superior -->
+    <header class="cabecalho-principal">
+        <nav class="menu-navegacao">
+            <h1 class="nome-titulo">Willian C. Graças</h1>
+            <ul>
+                <li><a href="#sobre-mim">Sobre Mim</a></li> 
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Sobre Mim -->
+        <section id="sobre-mim" class="secao">
+            <h2>Sobre Mim</h2>
+            <p>Olá! Meu nome é Willian e sou um entusiasta da tecnologia e do desenvolvimento de soluções digitais.</p>
+            <br>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta officia obcaecati recusandae vel? Enim ad ullam velit, debitis tenetur nobis atque? Ex eveniet optio reprehenderit possimus sunt placeat, excepturi eos consequatur est.</p>
+        </section>
+
+        <!-- Seção Formação -->
+        <section id="formacao" class="secao">
+            <h2>Formação</h2>
+            <ul>
+                <li>Tecnologia em Banco de Dados - UNINTER</li>
+                <li>SQL - Comunidade Bruce Fonseca</li>
+                <li>SQL - DataDrivenSchool</li>
+                <li>Power BI - Comunidade Bruce Fonseca</li>
+            </ul>
+        </section>
+
+        <!-- parte do Portfólio  utilizei uma clase e um id -->
+        <section id="portfolio" class="secao">
+            <h2>Portfólio</h2>
+                <!-- Exemplo de projeto -->
+                <div class="projeto"></div>
+                    <h3>web site seneamento </h3>
+                    <p>desenvolvi um site para consentizar as pessoas a nao jogar lixos em comunidades carrentes, no site o usuario, formulario e como enviar foto do local  </p>
+                    <a href="https://github.com/williancdasgracas/HTML"> projeto </a>
+                </div>
+                <br>
+                <div class="projeto">
+                
+                    <h3>Analise de PIB </h3>
+                    <p>Descrição breve do projeto desenvolvido.</p>
+                    <a href="https://github.com/williancdasgracas/projeto-analise-pib"> projeto </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato fiz um formulario onde o usuario pode colocar o nome, o email, e uma mensagem tambem  -->
+        <section id="contato" class="secao">
+            <h2>Contato</h2>
+            <form id="formulario-contato">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" required></textarea>
+
+                <button type="submit">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+    <script src="index.js"></script>
+
+
+
+</body>
+</html>
